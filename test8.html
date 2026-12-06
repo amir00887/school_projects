@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POWER NUTRITION | فروشگاه مکمل</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: #222;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            color: #ef3030;
+            font-size: 24px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #ef3030;
+        }
+
+        .hero {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .hero h2 {
+            font-size: 35px;
+            color: #ff3838;
+        }
+
+        .hero p {
+            line-height: 2;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #e52525;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        .products {
+            padding: 35px 8%;
+            text-align: center;
+        }
+
+        .product-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .product {
+            background-color: white;
+            width: 220px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ccc;
+        }
+
+        .product h3 {
+            color: #222;
+        }
+
+        .price {
+            color: #e52525;
+            font-weight: bold;
+        }
+
+        .about {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+            line-height: 2;
+        }
+
+        footer {
+            background-color: #080808;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+                text-align: center;
+            }
+
+            nav {
+                line-height: 2.5;
+            }
+
+            .hero h2 {
+                font-size: 26px;
+            }
+
+            .product {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>POWER NUTRITION</h1>
+
+        <nav>
+            <a href="#">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>قدرتت رو آزاد کن!</h2>
+        <p>
+            به فروشگاه مکمل‌های بدنسازی خوش آمدید.
+            <br>
+            محصولات ورزشی را مشاهده کنید.
+        </p>
+        <a href="#products" class="btn">مشاهده محصولات</a>
+    </section>
+
+    <section class="products" id="products">
+        <h2>محصولات فروشگاه</h2>
+
+        <div class="product-list">
+
+            <div class="product">
+                <h3>پروتئین وی</h3>
+                <p>مکمل پروتئینی ورزشی</p>
+                <p class="price">۲,۵۰۰,۰۰۰ تومان</p>
+                <a href="#" class="btn">مشاهده محصول</a>
+            </div>
+
+            <div class="product">
+                <h3>کراتین</h3>
+                <p>کراتین مونوهیدرات</p>
+                <p class="price">۱,۲۰۰,۰۰۰ تومان</p>
+                <a href="#" class="btn">مشاهده محصول</a>
+            </div>
+
+            <div class="product">
+                <h3>مولتی‌ویتامین</h3>
+                <p>مکمل ویتامین و مواد معدنی</p>
+                <p class="price">۸۵۰,۰۰۰ تومان</p>
+                <a href="#" class="btn">مشاهده محصول</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>درباره فروشگاه ما</h2>
+        <p>
+            هدف ما معرفی و عرضه محصولات ورزشی
+            و مکمل‌های بدنسازی است.
+        </p>
+    </section>
+
+    <footer id="contact">
+        <p>تماس با ما: ۰۹۱۲۱۲۳۴۵۶۷</p>
+        <p>تمام حقوق محفوظ است.</p>
+        <p>POWER NUTRITION © ۱۴۰۵</p>
+    </footer>
+
+</body>
+</html>
